@@ -16,6 +16,9 @@
     "dev": {
       "cache": false,
       "persistent": true
+    },
+    "build-keycloak-theme": {
+      "outputs": ["dist/**", "dist_keycloak/**"]
     }
   }
 }
